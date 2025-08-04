@@ -1,0 +1,5 @@
+url: https://ascentsoftware.github.io/ascentdown/
+
+template:
+  package: ascentdown
+  bootstrap: 5
